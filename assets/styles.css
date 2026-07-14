@@ -112,7 +112,7 @@ p{max-width:65ch}
 }
 .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
 .brand{display:flex;align-items:center;gap:12px;line-height:1}
-.brand-mark{width:44px;height:40px;flex:none;display:block}
+.brand-mark{width:46px;height:46px;object-fit:contain;flex:none;display:block}
 .brand-txt{display:flex;flex-direction:column}
 .brand .name{font-family:var(--font-display);font-weight:800;font-size:1.35rem;letter-spacing:.04em}
 .brand .sub{font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-top:5px}
